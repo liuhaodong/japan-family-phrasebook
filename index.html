@@ -214,11 +214,11 @@
       <div class="itin-legs-timeline" id="itin-legs-timeline"></div>
     </div>
 
-    <!-- 5. Ginza 7th Anniversary Lunch Deck (Dec 14–18) -->
+    <!-- 5. Ginza 7th Anniversary Lunch Deck (Dec 15–18) -->
     <div class="itin-card-block" id="itin-ginza-section">
       <div class="itin-block-header">
-        <h2 class="itin-section-title">🥂 结婚7周年 · 银座五场顶级板前/包厢午餐日程 (12/14 – 12/18)</h2>
-        <span class="itin-section-sub">Jinny & Jaycie 就读魔法保育园期间 · 浩东 & Sherry 二人世界庆祝日程</span>
+        <h2 class="itin-section-title">🥂 结婚7周年 · 银座已确认板前/包厢午餐日程 (12/15 – 12/18)</h2>
+        <span class="itin-section-sub">Jinny & Jaycie 就读「銀座インターナショナル保育園 あんふぁにぃ」(12/14–17) 期间 · 浩东 & Sherry 二人世界庆祝日程</span>
       </div>
       <div class="ginza-deck-grid" id="itin-ginza-grid"></div>
     </div>
@@ -227,8 +227,8 @@
     <div class="itin-two-col">
       <div class="itin-card-block">
         <div class="itin-block-header">
-          <h2 class="itin-section-title">✈️ 国际往返航班 (ZIPAIR #CYBNOT)</h2>
-          <span class="itin-section-sub">旧金山 (SFO) ⇄ 东京成田 T1 (NRT)</span>
+          <h2 class="itin-section-title">✈️ 国际与日本国内航班 (ZIPAIR · ANA)</h2>
+          <span class="itin-section-sub">SFO ⇄ NRT T1 (#CYBNOT) · HND ⇄ FUK (#FXTJ65 / #E2Z36O)</span>
         </div>
         <div id="itin-flights-list" class="itin-flights-list"></div>
       </div>
@@ -287,7 +287,7 @@
 
   <!-- Data & Application Scripts -->
   <script src="vendor/leaflet/leaflet.js?v=18"></script>
-  <script src="data/itinerary.js?v=18"></script>
+  <script src="data/itinerary.js?v=19"></script>
   <script src="data/modules_1_to_6.js?v=18"></script>
   <script src="data/modules_7_to_12.js?v=18"></script>
   <script src="data/modules_13_to_18.js?v=18"></script>
@@ -297,7 +297,7 @@
   <script src="data/grammar_n5_n3.js?v=18"></script>
   <script src="data/video_grammar.js?v=18"></script>
   <script src="data/learning_extras.js?v=18"></script>
-  <script src="app.js?v=32"></script>
+  <script src="app.js?v=33"></script>
   <script src="oral_coach.js?v=32"></script>
   <script src="learning.js?v=36"></script>
   <script src="sensei_ui.js?v=41"></script>
@@ -309,7 +309,7 @@
         refreshing = true;
         window.location.reload();
       });
-      navigator.serviceWorker.register("sw.js?v=41").then((reg) => {
+      navigator.serviceWorker.register("sw.js?v=42").then((reg) => {
         reg.update().catch(() => {});
       }).catch(() => {});
     }

@@ -1016,8 +1016,8 @@
 
     const body = openModalHtml(`
       <div>
-        <h2 style="font-size:1.3rem;font-weight:800;margin-bottom:0.25rem;">🍣 银座夫妻结婚7周年 Omakase 午餐预约夹 (12/14–12/18)</h2>
-        <p style="font-size:0.86rem;color:var(--text-secondary);">Jinny 和 Jaycie 在保育园期间的5场银座二人世界午餐预约信息。</p>
+        <h2 style="font-size:1.3rem;font-weight:800;margin-bottom:0.25rem;">🍣 银座夫妻结婚7周年 Omakase 午餐预约夹 (12/15–12/18)</h2>
+        <p style="font-size:0.86rem;color:var(--text-secondary);">Jinny 和 Jaycie 保育园周期间已确认的 3 场银座二人世界午餐预约信息（12/17 五明已取消）。</p>
         <div class="vault-grid">${cardsHtml}</div>
       </div>
     `);
@@ -1798,24 +1798,24 @@
       { d: "12/7", dow: "周一", leg: "leg2", color: "#4f46e5", city: "🗼 东京高轮", sub: "N'EX→品川樱花塔" },
       { d: "12/8", dow: "周二", leg: "leg2", color: "#4f46e5", city: "🗼 东京高轮", sub: "庭园散步·倒时差" },
       { d: "12/9", dow: "周三", leg: "leg3", color: "#0284c7", city: "⛷️ 轻井泽滑雪", sub: "寄大箱→新干线" },
-      { d: "12/10", dow: "周四", leg: "leg3", color: "#0284c7", city: "⛷️ 轻井泽滑雪", sub: "Jinny滑雪课·玩雪" },
-      { d: "12/11", dow: "周五", leg: "leg3", color: "#0284c7", city: "⛷️ 轻井泽滑雪", sub: "滑雪·温泉·奥莱" },
+      { d: "12/10", dow: "周四", leg: "leg3", color: "#0284c7", city: "⛷️ Jinny滑雪私教", sub: "10:30 Pandaruman 1对1" },
+      { d: "12/11", dow: "周五", leg: "leg3", color: "#0284c7", city: "⛷️ 轻井泽滑雪", sub: "轮班滑雪·温泉·奥莱" },
       { d: "12/12", dow: "周六", leg: "leg4", color: "#db2777", city: "🗼 返东京高轮", sub: "入住新高轮王子" },
       { d: "12/13", dow: "周日", leg: "leg4", color: "#db2777", city: "👨‍👩‍👧‍👧 东京亲子日", sub: "保育园行前准备" },
-      { d: "12/14", dow: "周一", leg: "leg4", color: "#db2777", city: "🍣 银座おのでら", sub: "保育园D1·11:00(待绑卡)" },
-      { d: "12/15", dow: "周二", leg: "leg4", color: "#db2777", city: "🍤 银座よこ田", sub: "保育园D2·11:30天妇罗" },
-      { d: "12/16", dow: "周三", leg: "leg4", color: "#db2777", city: "🥩 银座山科(包厢)", sub: "保育园D3·12:00牛排" },
-      { d: "12/17", dow: "周四", leg: "leg4", color: "#db2777", city: "🥩 银座五明铁板", sub: "保育园D4·12:00秋田牛" },
-      { d: "12/18", dow: "周五", leg: "leg4", color: "#db2777", city: "🍶 银座Ukai割烹", sub: "保育园D5·12:00收官" },
-      { d: "12/19", dow: "周六", leg: "leg5", color: "#ea580c", city: "✈️ 飞九州福冈", sub: "HND→FUK·福冈君悦" },
-      { d: "12/20", dow: "周日", leg: "leg5", color: "#ea580c", city: "🍜 福冈博多", sub: "运河城·博多豚骨拉面" },
-      { d: "12/21", dow: "周一", leg: "leg5", color: "#ea580c", city: "♨️ 由布院温泉", sub: "寄大箱→龟之井别庄" },
-      { d: "12/22", dow: "周二", leg: "leg5", color: "#ea580c", city: "♨️ 金鳞湖→福冈", sub: "晨雾散步→回福冈君悦" },
+      { d: "12/14", dow: "周一", leg: "leg4", color: "#db2777", city: "🏥 湘南美容诊所", sub: "あんふぁにぃD1·11:00新桥" },
+      { d: "12/15", dow: "周二", leg: "leg4", color: "#db2777", city: "🍤 银座よこ田", sub: "あんふぁにぃD2·11:30天妇罗" },
+      { d: "12/16", dow: "周三", leg: "leg4", color: "#db2777", city: "🥩 银座山科(包厢)", sub: "あんふぁにぃD3·12:00牛排" },
+      { d: "12/17", dow: "周四", leg: "leg4", color: "#db2777", city: "🛍️ 银座自由二人日", sub: "あんふぁにぃD4·现金结账" },
+      { d: "12/18", dow: "周五", leg: "leg4", color: "#db2777", city: "🍶 银座Ukai割烹", sub: "12:00收官·确认当天托育" },
+      { d: "12/19", dow: "周六", leg: "leg5", color: "#ea580c", city: "✈️ NH253飞福冈", sub: "12:40 HND→FUK·福冈君悦" },
+      { d: "12/20", dow: "周日", leg: "leg5", color: "#ea580c", city: "🎈 面包超人博物馆", sub: "10:00博多Riverain·已购票" },
+      { d: "12/21", dow: "周一", leg: "leg5", color: "#ea580c", city: "♨️ 由布3号→龟之井", sub: "12:14→14:39接驳·8番馆" },
+      { d: "12/22", dow: "周二", leg: "leg5", color: "#ea580c", city: "🚂 由布院之森→福冈", sub: "12:01→14:19·回福冈君悦" },
       { d: "12/23", dow: "周三", leg: "leg5", color: "#ea580c", city: "🎄 福冈圣诞周", sub: "福冈君悦·九州慢游" },
-      { d: "12/24", dow: "周四", leg: "leg5", color: "#ea580c", city: "🎄 平安夜福冈", sub: "博多圣诞市集灯光秀" },
+      { d: "12/24", dow: "周四", leg: "leg5", color: "#ea580c", city: "🥩 平安夜·博多みやちく", sub: "18:00中洲铁板烧·全家4人" },
       { d: "12/25", dow: "周五", leg: "leg5", color: "#ea580c", city: "🎅 圣诞节九州", sub: "熊本/门司港或市内游" },
-      { d: "12/26", dow: "周六", leg: "leg5", color: "#ea580c", city: "🍜 福冈收官日", sub: "屋台美食·伴手礼采购" },
-      { d: "12/27", dow: "周日", leg: "leg6", color: "#059669", city: "🚝 飞羽田→浜松町", sub: "单轨15m直达Airbnb" },
+      { d: "12/26", dow: "周六", leg: "leg5", color: "#ea580c", city: "🧸 福冈玩具美术馆", sub: "10:00 LaLaport·已购票" },
+      { d: "12/27", dow: "周日", leg: "leg6", color: "#059669", city: "🚝 NH254→浜松町", sub: "13:25 FUK→HND·单轨直达" },
       { d: "12/28", dow: "周一", leg: "leg6", color: "#059669", city: "🗼 浜松町·芝公园", sub: "东京塔散步·超市采购" },
       { d: "12/29", dow: "周二", leg: "leg6", color: "#059669", city: "🗼 东京深度游", sub: "山手线/大江户线溜娃" },
       { d: "12/30", dow: "周三", leg: "leg6", color: "#059669", city: "🗼 岁末东京", sub: "年末采买·亲子乐园" },
@@ -1856,8 +1856,8 @@
         <div class="kpi-card">
           <div class="kpi-icon">🥂</div>
           <div>
-            <div class="kpi-val">5 场银座7周年午餐</div>
-            <div class="kpi-label">12/14–12/18 姐妹保育园周</div>
+            <div class="kpi-val">3 场已确认银座午餐</div>
+            <div class="kpi-label">12/14–12/17 あんふぁにぃ保育园周</div>
           </div>
         </div>
         <div class="kpi-card">

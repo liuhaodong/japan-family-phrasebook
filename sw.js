@@ -1,9 +1,9 @@
-const CACHE_NAME = "japan-family-phrasebook-v41";
+const CACHE_NAME = "japan-family-phrasebook-v42";
 const ASSETS = [
   "./",
   "./index.html",
   "./styles.css?v=37",
-  "./app.js?v=32",
+  "./app.js?v=33",
   "./oral_coach.js?v=32",
   "./learning.js?v=36",
   "./sensei_ui.js?v=37",
@@ -11,7 +11,7 @@ const ASSETS = [
   "./manifest.json?v=20",
   "./vendor/leaflet/leaflet.css?v=18",
   "./vendor/leaflet/leaflet.js?v=18",
-  "./data/itinerary.js?v=18",
+  "./data/itinerary.js?v=19",
   "./data/modules_1_to_6.js?v=18",
   "./data/modules_7_to_12.js?v=18",
   "./data/modules_13_to_18.js?v=18",
