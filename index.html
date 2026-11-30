@@ -288,15 +288,15 @@
   <!-- Data & Application Scripts -->
   <script src="vendor/leaflet/leaflet.js?v=18"></script>
   <script src="data/itinerary.js?v=19"></script>
-  <script src="data/modules_1_to_6.js?v=18"></script>
-  <script src="data/modules_7_to_12.js?v=18"></script>
+  <script src="data/modules_1_to_6.js?v=19"></script>
+  <script src="data/modules_7_to_12.js?v=19"></script>
   <script src="data/modules_13_to_18.js?v=18"></script>
   <script src="data/audio_manifest.js?v=18"></script>
   <script src="data/audio_learning_manifest.js?v=18"></script>
   <script src="data/verbs_top200.js?v=18"></script>
   <script src="data/grammar_n5_n3.js?v=18"></script>
   <script src="data/video_grammar.js?v=18"></script>
-  <script src="data/learning_extras.js?v=18"></script>
+  <script src="data/learning_extras.js?v=19"></script>
   <script src="app.js?v=33"></script>
   <script src="oral_coach.js?v=32"></script>
   <script src="learning.js?v=36"></script>
@@ -309,7 +309,7 @@
         refreshing = true;
         window.location.reload();
       });
-      navigator.serviceWorker.register("sw.js?v=42").then((reg) => {
+      navigator.serviceWorker.register("sw.js?v=43").then((reg) => {
         reg.update().catch(() => {});
       }).catch(() => {});
     }

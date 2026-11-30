@@ -5581,7 +5581,7 @@ window.JP_LEARNING_EXTRAS = {
       "kana": "ミディアムレア",
       "romaji": "midiamu rea",
       "wrongGuess": "Medium Rare",
-      "realCn": "牛排五分熟（五明铁板烧推荐熟度！）",
+      "realCn": "牛排五分熟（银座山科 / 博多みやちく 推荐熟度！）",
       "ex": "ステーキの焼（や）き加減（かげん）はミディアムレアでお願（ねが）いします。",
       "exCn": "牛排熟度请做五分熟。"
     },

@@ -1,4 +1,4 @@
-const CACHE_NAME = "japan-family-phrasebook-v42";
+const CACHE_NAME = "japan-family-phrasebook-v43";
 const ASSETS = [
   "./",
   "./index.html",
@@ -12,15 +12,15 @@ const ASSETS = [
   "./vendor/leaflet/leaflet.css?v=18",
   "./vendor/leaflet/leaflet.js?v=18",
   "./data/itinerary.js?v=19",
-  "./data/modules_1_to_6.js?v=18",
-  "./data/modules_7_to_12.js?v=18",
+  "./data/modules_1_to_6.js?v=19",
+  "./data/modules_7_to_12.js?v=19",
   "./data/modules_13_to_18.js?v=18",
   "./data/audio_manifest.js?v=18",
   "./data/audio_learning_manifest.js?v=18",
   "./data/verbs_top200.js?v=18",
   "./data/grammar_n5_n3.js?v=18",
   "./data/video_grammar.js?v=18",
-  "./data/learning_extras.js?v=18"
+  "./data/learning_extras.js?v=19"
 ];
 
 self.addEventListener("install", (event) => {

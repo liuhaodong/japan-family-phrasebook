@@ -1026,11 +1026,11 @@ window.PHRASE_MODULES_1_6 = [
   {
     id: 6,
     number: "模块六",
-    title: "东京保育园接送沟通 (Maho no Hoikuen)",
-    enTitle: "Tokyo Nursery Drop-Off & Pick-Up (Dec 12–19)",
+    title: "东京保育园接送沟通 (銀座 あんふぁにぃ)",
+    enTitle: "Tokyo Nursery Drop-Off & Pick-Up — Enfant Ginza (Dec 14–17)",
     icon: "🎒",
     legs: ["leg4"],
-    summary: "适用于 12/12–12/19 东京保育园周。早上送娃（体温、过敏、Jaycie 纸尿裤与午睡习惯、包内物品）与傍晚接娃（吃饭、午睡、排便、与老师深度交流及周五道谢）。",
+    summary: "适用于 12/14(周一)–12/17(周四) 09:30–17:30「銀座インターナショナル保育園 あんふぁにぃ」(銀座2-12-3 ライトビル2F · TEL 03-6278-7858)。涵盖早上送娃交接（体温、健康检查表、护照与必带物品）、傍晚接娃沟通及 12/17 最终日现金结账道谢。",
     sections: [
       {
         title: "6.1 早上送娃（Drop-off）与生活习惯交接",
@@ -1048,7 +1048,7 @@ window.PHRASE_MODULES_1_6 = [
             jp: "今朝（けさ）の体温（たいおん）は、ジニーが36.5度（さんじゅうろくてんごど）、ジェイシーが36.6度（さんじゅうろくてんろくど）で、2人（ふたり）ともとても元気（げんき）です。朝（あさ）ご飯（はん）もよく食（た）べました。",
             romaji: "Kesa no taion wa, Jinii ga sanjuurokuten-godo, Jeishii ga sanjuurokuten-rokudo de, futari tomo totemo genki desu. Asagohan mo yoku tabemashita.",
             cn: "今天早上的体温，Jinny 是36.5度，Jaycie 是36.6度，两个人都很有精神，早饭也吃得很好。",
-            tip: "日本保育园每天早上必查体温（検温 ken'on）和早饭情况。"
+            tip: "あんふぁにぃ首日需出示护照并填写《一时预かり同意书》，每日登园需填写《健康チェック表》（含早晨体温 ken'on）。"
           },
           {
             id: "m6-s1-3",
@@ -1062,7 +1062,8 @@ window.PHRASE_MODULES_1_6 = [
             tag: "交代背包物品",
             jp: "リュックの中（なか）に、着替（きが）え2セットと、おむつ5枚（ごまい）、おしりふき、水筒（すいとう）が入（はい）っています。すべて名前（なまえ）が書（か）いてあります。",
             romaji: "Ryukku no naka ni, kigae ni-setto to, omutsu gomai, oshirifuki, suitou ga haitte imasu. Subete namae ga kaite arimasu.",
-            cn: "背包里装着2套换洗衣服、5片纸尿裤、湿巾和水杯。所有东西上面都写了名字。"
+            cn: "背包里装着2套换洗衣服、5片纸尿裤、湿巾和水杯。所有东西上面都写了名字。",
+            tip: "あんふぁにぃ每日必带：换洗衣物1套、吃饭围兜、户外散步鞋袜、帽子；首日另带午睡毯（午餐/尿裤/饮品已包含在 ¥860/天 Pack 中）。"
           },
           {
             id: "m6-s1-5",
@@ -1076,7 +1077,8 @@ window.PHRASE_MODULES_1_6 = [
             tag: "约定接娃时间与联系方式",
             jp: "今日（きょう）は17時（じゅうななじ）［／ 16時半（じゅうろくじはん）］ごろにお迎（むか）えに来（き）ます。緊急（きんきゅう）の時（とき）は、この電話番号（でんわばんごう）かメールにご連絡（れんらく）ください。",
             romaji: "Kyou wa juunanaji [ / juurokuji-han] goro ni omukae ni kimasu. Kinkyuu no toki wa, kono denwa bangou ka meeru ni gorenraku kudasai.",
-            cn: "今天我们大概17点［／ 16点半］左右来接她们。紧急情况请打这个电话号码或发邮件联系我们。"
+            cn: "今天我们大概17点［／ 16点半］左右来接她们。紧急情况请打这个电话号码或发邮件联系我们。",
+            tip: "あんふぁにぃ已确认托管时段为 12/14–12/17 每日 09:30–17:30（园方电话：03-6278-7858，设施长：佐々木翔）。"
           }
         ]
       },
@@ -1107,7 +1109,8 @@ window.PHRASE_MODULES_1_6 = [
             tag: "最后一天感谢老师",
             jp: "1週間（いっしゅうかん）、本当（ほんとう）にありがとうございました！先生方（せんせいがた）のおかげで、娘（むすめ）たちも毎日（まいにち）楽（たの）しく通（かよ）えましたし、私（わたし）たち夫婦（ふうふ）も素晴（すば）らしい結婚記念日（けっこんきねんび）を過（す）ごせました！",
             romaji: "Isshuukan, hontou ni arigatou gozaimashita! Senseigata no okage de, musumetachi mo mainichi tanoshiku kayoemashita shi, watashitachi fuufu mo subarashii kekkon kinenbi wo sugosemashita!",
-            cn: "这一周真的非常感谢你们！托各位老师的福，女儿们每天都很开心地来上学，我们夫妻俩也度过了美好的结婚纪念日！"
+            cn: "这一周真的非常感谢你们！托各位老师的福，女儿们每天都很开心地来上学，我们夫妻俩也度过了美好的结婚纪念日！",
+            tip: "⚠️ あんふぁにぃ最终日为 12/17(周四)，请备足日元现金于接娃时结账（不支持刷卡；¥1,600/小时 + ¥860/天 Pack 每人）。"
           }
         ]
       }
@@ -1116,7 +1119,7 @@ window.PHRASE_MODULES_1_6 = [
       {
         id: "m6-d1",
         title: "对话 6A：第一天早上送 Jinny & Jaycie 去保育园交接",
-        context: "时间：12/14 周一早上，送两个女儿去 Maho no Hoikuen，随后夫妻去银座吃鮨おのでら。",
+        context: "时间：12/14 周一 09:30，送两个女儿去「銀座インターナショナル保育園 あんふぁにぃ」(銀座2-12-3)，随后前往新桥湘南美容诊所。",
         turns: [
           {
             speaker: "us",
@@ -1158,7 +1161,7 @@ window.PHRASE_MODULES_1_6 = [
       {
         id: "m6-d2",
         title: "对话 6B：傍晚接娃听老师汇报今日表现（給食・お昼寝・お散歩）",
-        context: "时间：下午 16:45 回到保育园接女儿。",
+        context: "时间：下午 17:15–17:30 回到「あんふぁにぃ保育園」接女儿（12/17 最终日同步现金结账）。",
         turns: [
           {
             speaker: "us",

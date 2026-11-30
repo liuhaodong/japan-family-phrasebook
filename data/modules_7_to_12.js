@@ -3,11 +3,11 @@ window.PHRASE_MODULES_7_12 = [
   {
     id: 7,
     number: "模块七",
-    title: "银座夫妻纪念日 Omakase 午餐实战",
-    enTitle: "Ginza Couples 7th Anniversary Omakase Lunches (Dec 14–18)",
+    title: "银座夫妻纪念日 Omakase 午餐与和牛铁板烧实战",
+    enTitle: "Ginza 7th Anniversary Omakase & Wagyu Teppanyaki (Dec 15–24)",
     icon: "🍣",
-    legs: ["leg4"],
-    summary: "专为 12/14–12/18 五场银座结婚7周年午餐定制：鮨 銀座おのでら (12/14)、銀座 よこ田 (12/15)、銀座 山科 (12/16)、秋田牛鉄板焼 銀座 五明 (12/17)、銀座 kappou ukai (12/18)。",
+    legs: ["leg4", "leg5"],
+    summary: "专为银座结婚7周年午餐及福冈平安夜铁板烧定制：銀座 よこ田 (12/15)、銀座 山科 (12/16)、銀座 kappou ukai 肉匠 (12/18) + 福冈博多みやちく (12/24)。（原 12/17 银座五明已取消）",
     sections: [
       {
         title: "7.1 进店报 Tabelog 预约与结婚7周年破冰神句",
@@ -18,7 +18,7 @@ window.PHRASE_MODULES_7_12 = [
             jp: "こんにちは。12時（じゅうにじ）［／ 11時（じゅういちじ）・11時半（じゅういちじはん）］から食（た）べログで予約（よやく）している劉（りゅう）［LIU Haodong］です。2名（にめい）です。",
             romaji: "Konnichiwa. Juuniji [ / Juuichiji / Juuichiji-han] kara Tabelogu de yoyaku shite iru Ryuu [LIU Haodong] desu. Nimei desu.",
             cn: "您好，我是通过 Tabelog 预约了12点［／11点·11点半］的刘［LIU Haodong］，两位。",
-            tip: "預約號速查：12/15 銀座よこ田 (TD6NPNPJZH)、12/16 銀座山科 (899X3CQLAL)、12/17 銀座五明 (JSZXLQDDQV)、12/18 kappou ukai (E3YXY4QXVN)。"
+            tip: "预约号速查：12/15 銀座よこ田 (TD6NPNPJZH)、12/16 銀座山科 (899X3CQLAL)、12/18 銀座 kappou ukai 肉匠 (E3YXY4QXVN)、12/24 博多みやちく (6NEQVVS2R4)。"
           },
           {
             id: "m7-s1-2",
@@ -92,7 +92,7 @@ window.PHRASE_MODULES_7_12 = [
           },
           {
             id: "m7-s3-3",
-            tag: "12/17 银座五明：秋田牛铁板烧熟度",
+            tag: "铁板烧牛排熟度（12/24 博多みやちく 宫崎牛等通用）",
             jp: "おすすめの焼（や）き加減（かげん）［ミディアムレア］でお願（ねが）いします。ガーリックチップもぜひお願（ねが）いします！",
             romaji: "Osusume no yakikagen [midiamu-rea] de onegai shimasu. Gaarikku chippu mo zehi onegai shimasu!",
             cn: "麻烦按主厨推荐的熟度［三分熟 Medium Rare］来煎。蒜片也请一定要加！"
@@ -106,7 +106,7 @@ window.PHRASE_MODULES_7_12 = [
           },
           {
             id: "m7-s3-5",
-            tag: "夸寿司（12/14 鮨 銀座おのでら）",
+            tag: "夸寿司（12/15 銀座 よこ田 等板前寿司通用）",
             jp: "口（くち）の中（なか）でふわっととろけますね！赤酢（あかず）のシャリの温度（おんど）とネタのバランスが最高（さいこう）です。",
             romaji: "Kuchi no naka de fuwatto torokemasu ne! Akazu no shari no ondo to neta no baransu ga saikou desu.",
             cn: "在嘴里轻柔地化开了！红醋饭的温度和鱼生的平衡感简直绝了。"
@@ -120,7 +120,7 @@ window.PHRASE_MODULES_7_12 = [
           },
           {
             id: "m7-s3-7",
-            tag: "夸和牛炸牛排与铁板烧（12/16 山科 · 12/17 五明）",
+            tag: "夸和牛炸牛排与铁板烧（12/16 銀座山科 · 12/24 博多みやちく）",
             jp: "シャトーブリアン［／ 秋田牛（あきたぎゅう）］が驚（おどろ）くほど柔（やわ）らかくてジューシーですね！脂（あぶら）が上品（じょうひん）で全然（ぜんぜん）重（おも）くないです。",
             romaji: "Shatooburian [ / Akitagyuu] ga odoroku hodo yawarakakute juushii desu ne! Abura ga jouhin de zenzen omokunai desu.",
             cn: "夏多布里昂［／ 秋田牛］嫩得惊人，汁水太丰富了！油脂非常高雅，一点都不腻。"
@@ -157,7 +157,7 @@ window.PHRASE_MODULES_7_12 = [
     dialogues: [
       {
         id: "m7-d1",
-        title: "对话 7A：在「鮨 銀座おのでら / 銀座よこ田 / kappou ukai」板前与大将互动",
+        title: "对话 7A：在「銀座 よこ田 (12/15) / kappou ukai 肉匠 (12/18)」板前与大将互动",
         context: "地点：银座板前吧台（Counter Seating），主厨询问忌口并呈上招牌菜。",
         turns: [
           {
@@ -192,8 +192,8 @@ window.PHRASE_MODULES_7_12 = [
       },
       {
         id: "m7-d2",
-        title: "对话 7B：在「銀座 山科 (12/16) / 銀座 五明 (12/17)」点饮品与调整牛肉熟度",
-        context: "地点：12/16 银座山科包厢（夏多布里昂炸牛排套餐）或 12/17 银座五明铁板烧。",
+        title: "对话 7B：在「銀座 山科 (12/16) / 博多みやちく (12/24)」点饮品与调整牛肉熟度",
+        context: "地点：12/16 银座山科包厢（夏多布里昂炸牛排套餐）或 12/24 福冈博多みやちく 宫崎牛铁板烧。",
         turns: [
           {
             speaker: "them",
